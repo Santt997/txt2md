@@ -1,0 +1,9 @@
+name: txt2md
+channels:
+  - defaults
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - jupyter
+      - markdown
